@@ -11,9 +11,9 @@ heat: 43
 score: 0.453
 readMinutes: 1
 image: "https://www.oag.state.va.us/images/OAG-Tile-Image-Jones_20260121.jpg?20220117"
-hnPoints: 389
-hnComments: 242
-buzz: 96
+hnPoints: 444
+hnComments: 335
+buzz: 98
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

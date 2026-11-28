@@ -11,9 +11,9 @@ heat: 47
 score: 0.51639
 readMinutes: 1
 image: "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-hnPoints: 408
-hnComments: 156
-buzz: 97
+hnPoints: 574
+hnComments: 198
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

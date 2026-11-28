@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 46
 score: 0.50206
 readMinutes: 1
-hnPoints: 13
-hnComments: 2
-buzz: 42
+hnPoints: 51
+hnComments: 7
+buzz: 64
 ---
 
 performance because this format optimizes SIMD support etc. Comments
