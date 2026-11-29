@@ -11,8 +11,8 @@ heat: 70
 score: 0.47349
 readMinutes: 1
 image: "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
-hnPoints: 865
-hnComments: 366
+hnPoints: 1155
+hnComments: 445
 buzz: 100
 ---
 

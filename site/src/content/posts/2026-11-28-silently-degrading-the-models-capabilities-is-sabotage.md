@@ -12,9 +12,9 @@ score: 0.55392
 readMinutes: 1
 image: "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg"
 imageAlt: "Tim Sweeney profile picture"
-hnPoints: 447
-hnComments: 162
-buzz: 98
+hnPoints: 678
+hnComments: 279
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
