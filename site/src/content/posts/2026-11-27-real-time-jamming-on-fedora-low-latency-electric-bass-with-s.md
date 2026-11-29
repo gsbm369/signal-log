@@ -11,9 +11,9 @@ heat: 61
 score: 0.79243
 readMinutes: 1
 image: "https://fedoramagazine.org/wp-content/uploads/2026/11/jamming_on_feodra-300x127.jpg"
-hnPoints: 0
+hnPoints: 1
 hnComments: 0
-buzz: 0
+buzz: 11
 ---
 
 Thanks to Fedora Linux and its native adoption of the PipeWire architecture, real-time audio production and streaming on Linux have become extremely accessible and rock-solid. By pairing PipeWire with the open-source application SonoBus, you can transform your Fedora workstation into a virtual studio for ultra-low-latency remote rehearsals and jam sessions. Remote music collaboration has always [ ]

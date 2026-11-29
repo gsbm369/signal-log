@@ -12,9 +12,9 @@ score: 0.61747
 readMinutes: 1
 image: "https://emailfa.st/og.png"
 imageAlt: "EmailFast: every domain, one inbox. A Mac app; your mail stays in your own Cloudflare account."
-hnPoints: 301
-hnComments: 190
-buzz: 92
+hnPoints: 429
+hnComments: 234
+buzz: 98
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

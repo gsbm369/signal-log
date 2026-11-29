@@ -12,9 +12,9 @@ score: 0.54108
 readMinutes: 1
 image: "https://tinysfo.com/og-takeoff.jpg"
 imageAlt: "An illustrated SFO: a United jet lifting off past another taxiing below"
-hnPoints: 326
-hnComments: 108
-buzz: 93
+hnPoints: 468
+hnComments: 138
+buzz: 99
 ---
 
 Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!

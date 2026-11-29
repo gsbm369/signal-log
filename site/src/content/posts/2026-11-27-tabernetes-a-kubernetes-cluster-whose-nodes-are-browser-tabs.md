@@ -12,9 +12,9 @@ score: 0.39284
 readMinutes: 1
 image: "https://tabernet.es/card.png"
 imageAlt: "tabernetes: a Kubernetes cluster whose nodes are browser tabs, beside a globe of dots with lines from phones to the cluster"
-hnPoints: 215
-hnComments: 72
-buzz: 86
+hnPoints: 219
+hnComments: 75
+buzz: 87
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
