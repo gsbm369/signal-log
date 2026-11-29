@@ -11,9 +11,9 @@ heat: 63
 score: 0.65142
 readMinutes: 1
 image: "https://danilafe.com/banner.png"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 25
+hnComments: 6
+buzz: 52
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
