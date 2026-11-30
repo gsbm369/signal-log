@@ -12,9 +12,9 @@ score: 0.83124
 readMinutes: 1
 image: "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73"
 imageAlt: "Ai Lately"
-hnPoints: 240
-hnComments: 102
-buzz: 88
+hnPoints: 296
+hnComments: 130
+buzz: 92
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

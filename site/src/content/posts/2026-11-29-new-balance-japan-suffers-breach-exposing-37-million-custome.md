@@ -11,9 +11,9 @@ heat: 96
 score: 1.3474
 readMinutes: 1
 image: "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg"
-hnPoints: 0
+hnPoints: 3
 hnComments: 0
-buzz: 0
+buzz: 22
 ---
 
 New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.

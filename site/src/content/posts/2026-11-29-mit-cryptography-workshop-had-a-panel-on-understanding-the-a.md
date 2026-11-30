@@ -11,8 +11,8 @@ heat: 100
 score: 0.94378
 readMinutes: 1
 image: "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
-hnPoints: 283
-hnComments: 177
+hnPoints: 289
+hnComments: 189
 buzz: 91
 ---
 
