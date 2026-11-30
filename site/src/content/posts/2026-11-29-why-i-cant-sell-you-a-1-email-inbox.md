@@ -11,9 +11,9 @@ heat: 60
 score: 0.61343
 readMinutes: 1
 image: "https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png"
-hnPoints: 482
-hnComments: 236
-buzz: 99
+hnPoints: 695
+hnComments: 325
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
