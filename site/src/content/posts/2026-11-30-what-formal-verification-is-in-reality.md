@@ -12,9 +12,9 @@ score: 0.73651
 readMinutes: 1
 image: "https://formalverification.fail/_next/static/immutable/media/share-cover.0-nrdddq4o76f.png"
 imageAlt: "What formal verification is in reality. An engraved impossible triangle beside the title on a paper-colored background."
-hnPoints: 3
-hnComments: 0
-buzz: 22
+hnPoints: 31
+hnComments: 19
+buzz: 56
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

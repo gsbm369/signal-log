@@ -12,9 +12,9 @@ score: 0.63953
 readMinutes: 1
 image: "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&amp;w=1200&amp;q=75"
 imageAlt: "Claude and I Found a Dwarf Planet Candidate"
-hnPoints: 440
-hnComments: 164
-buzz: 98
+hnPoints: 534
+hnComments: 199
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

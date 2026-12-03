@@ -11,9 +11,9 @@ heat: 59
 score: 0.67349
 readMinutes: 1
 image: "https://cdn.mos.cms.futurecdn.net/trYq5cDwh7JRNFgti4NHSR-1920-80.png"
-hnPoints: 5
-hnComments: 0
-buzz: 29
+hnPoints: 6
+hnComments: 2
+buzz: 31
 ---
 
 The concept of Planet Nine has caught the astronomical community’s imagination, but is the world we are looking for just a little more massive than Earth?

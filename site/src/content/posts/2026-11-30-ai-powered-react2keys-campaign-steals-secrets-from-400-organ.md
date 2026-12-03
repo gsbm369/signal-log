@@ -11,9 +11,9 @@ heat: 68
 score: 0.87002
 readMinutes: 1
 image: "https://www.bleepstatic.com/content/hl-images/2026/11/30/keys.jpg"
-hnPoints: 0
+hnPoints: 2
 hnComments: 0
-buzz: 0
+buzz: 18
 ---
 
 An automated AI-powered credential theft campaign dubbed "React2Keys" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.

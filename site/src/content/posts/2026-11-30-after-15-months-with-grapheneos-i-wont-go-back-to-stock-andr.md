@@ -11,9 +11,9 @@ heat: 70
 score: 0.90965
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg"
-hnPoints: 3
+hnPoints: 6
 hnComments: 0
-buzz: 22
+buzz: 31
 ---
 
 It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.

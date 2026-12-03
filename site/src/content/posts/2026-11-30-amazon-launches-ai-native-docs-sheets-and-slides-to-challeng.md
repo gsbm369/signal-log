@@ -11,9 +11,9 @@ heat: 65
 score: 0.79101
 readMinutes: 1
 image: "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 1
+hnComments: 1
+buzz: 11
 ---
 
 Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [ ]

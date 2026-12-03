@@ -12,9 +12,9 @@ score: 0.63818
 readMinutes: 1
 image: "https://kudmitry.com/articles/self-hosted-software-development-factory/cover.png"
 imageAlt: "Self-hosted software development factory"
-hnPoints: 261
-hnComments: 122
-buzz: 90
+hnPoints: 331
+hnComments: 192
+buzz: 93
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
