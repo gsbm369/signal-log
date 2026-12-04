@@ -12,9 +12,9 @@ score: 0.85357
 readMinutes: 1
 image: "https://opengraph.githubassets.com/401441f5d57c7c04d7897a7cb14ff4d501b5f5ba15551ad86317d4189d388aaf/MiniMax-AI/MiniMax-M4"
 imageAlt: "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub."
-hnPoints: 375
-hnComments: 137
-buzz: 95
+hnPoints: 429
+hnComments: 147
+buzz: 98
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

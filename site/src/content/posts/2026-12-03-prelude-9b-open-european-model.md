@@ -11,8 +11,8 @@ heat: 54
 score: 0.5517
 readMinutes: 1
 image: "https://openeurollm.eu/opengraph-image.jpg"
-hnPoints: 732
-hnComments: 179
+hnPoints: 827
+hnComments: 206
 buzz: 100
 ---
 
