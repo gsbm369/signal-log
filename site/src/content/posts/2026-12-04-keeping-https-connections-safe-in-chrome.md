@@ -11,9 +11,9 @@ heat: 52
 score: 0.63447
 readMinutes: 1
 image: "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024"
-hnPoints: 234
-hnComments: 124
-buzz: 88
+hnPoints: 388
+hnComments: 209
+buzz: 96
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

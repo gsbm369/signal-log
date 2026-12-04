@@ -11,9 +11,9 @@ heat: 59
 score: 0.77413
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 3
+hnComments: 1
+buzz: 22
 ---
 
 Ukraine quadruples-down on robots as Russia commits more human soldiers.

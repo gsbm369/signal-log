@@ -12,9 +12,9 @@ score: 0.41615
 readMinutes: 1
 image: "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3"
 imageAlt: "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090: 78.76 tok/s decode on the filmed run, 24 GB of GPU memory, 510.3 GB of weights as released."
-hnPoints: 333
-hnComments: 70
-buzz: 93
+hnPoints: 369
+hnComments: 90
+buzz: 95
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

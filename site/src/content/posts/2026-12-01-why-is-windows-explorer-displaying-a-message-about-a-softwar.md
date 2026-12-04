@@ -11,9 +11,9 @@ heat: 52
 score: 0.56113
 readMinutes: 1
 image: "https://devblogs.microsoft.com/oldnewthing/wp-content/uploads/sites/38/2019/02/ShowCover.jpg"
-hnPoints: 28
-hnComments: 11
-buzz: 54
+hnPoints: 29
+hnComments: 12
+buzz: 55
 ---
 
 Deflecting blame onto the process you injected into. The post Why is Windows Explorer displaying a message about a software conflict with Roblox? appeared first on The Old New Thing .

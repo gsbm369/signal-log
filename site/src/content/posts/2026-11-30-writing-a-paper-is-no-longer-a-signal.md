@@ -12,7 +12,7 @@ score: 0.98931
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/11/manuscripts-feature-150x150.jpg"
 imageAlt: "A wire tray on a wooden desk, overflowing with blank paper, a red pencil on the sheets in front."
-hnPoints: 391
+hnPoints: 392
 hnComments: 304
 buzz: 96
 ---

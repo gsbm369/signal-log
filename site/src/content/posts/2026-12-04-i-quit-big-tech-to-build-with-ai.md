@@ -12,8 +12,8 @@ score: 0.56726
 readMinutes: 1
 image: "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png"
 imageAlt: "I Quit My Big Tech Job to Build with AI — Here&#x27;s What I Learned: a hand sketch of an SOC heat sink with fins, turned into a 3-D heat sink model with a temperature map"
-hnPoints: 588
-hnComments: 290
+hnPoints: 726
+hnComments: 368
 buzz: 100
 ---
 

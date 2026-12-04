@@ -12,9 +12,9 @@ score: 0.43538
 readMinutes: 1
 image: "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg"
 imageAlt: "macOS 27.3: New &quot;Accessibility&quot; Permission Warning Is Beyond Ridiculous"
-hnPoints: 305
-hnComments: 215
-buzz: 92
+hnPoints: 338
+hnComments: 247
+buzz: 94
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
