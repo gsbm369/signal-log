@@ -11,8 +11,8 @@ heat: 47
 score: 0.46434
 readMinutes: 1
 image: "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif"
-hnPoints: 854
-hnComments: 555
+hnPoints: 868
+hnComments: 559
 buzz: 100
 ---
 

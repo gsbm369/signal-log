@@ -12,8 +12,8 @@ score: 0.48235
 readMinutes: 1
 image: "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp"
 imageAlt: "Rex is now available to everyone"
-hnPoints: 687
-hnComments: 241
+hnPoints: 873
+hnComments: 298
 buzz: 100
 ---
 

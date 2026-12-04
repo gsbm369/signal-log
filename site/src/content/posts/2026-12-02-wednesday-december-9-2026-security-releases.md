@@ -12,7 +12,7 @@ score: 0.69035
 readMinutes: 1
 image: "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Wednesday,%20December%209,%202026%20Security%20Releases"
 hnPoints: 1
-hnComments: 0
+hnComments: 1
 buzz: 11
 ---
 

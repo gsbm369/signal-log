@@ -11,9 +11,9 @@ heat: 69
 score: 0.89348
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
-hnPoints: 1
+hnPoints: 2
 hnComments: 0
-buzz: 11
+buzz: 18
 ---
 
 Preparing for quantum-safe encryption means securing today's systems.

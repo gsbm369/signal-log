@@ -11,9 +11,9 @@ heat: 69
 score: 0.88341
 readMinutes: 1
 image: "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe"
-hnPoints: 334
-hnComments: 53
-buzz: 94
+hnPoints: 435
+hnComments: 74
+buzz: 98
 ---
 
 New PQC protection against “harvest now, decrypt later” attacks

@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 59
 score: 0.69107
 readMinutes: 1
-hnPoints: 17
-hnComments: 0
-buzz: 46
+hnPoints: 24
+hnComments: 1
+buzz: 52
 ---
 
 Version 5.0 of the Mastodon fediverse platform has been released. Notable changes in this release include a number of user-interface changes, moving moderation tools into a single page, a performance fix that reduces the number of notifications sent to other servers when accounts are deleted, and more.
