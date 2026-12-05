@@ -1,0 +1,13 @@
+[Unit]
+Description=signal.log refresh button: start a cycle when refresh-request moves
+Documentation=https://github.com/gsbm369/signal-log
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/ai-blog
+ExecStart=%h/ai-blog/scripts/refresh-poll.sh
+TimeoutStartSec=120
+StandardOutput=append:%h/ai-blog/logs/refresh-poll.log
+StandardError=append:%h/ai-blog/logs/refresh-poll.log

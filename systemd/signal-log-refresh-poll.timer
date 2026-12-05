@@ -1,0 +1,13 @@
+[Unit]
+Description=Poll for the owner's refresh button every 5 minutes
+Documentation=https://github.com/gsbm369/signal-log
+
+[Timer]
+# Every 5 minutes. No Persistent=: a missed poll is worth nothing, and the
+# first poll after boot (OnBootSec) picks up any press made while the VM was off.
+OnBootSec=2min
+OnCalendar=*:0/5
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

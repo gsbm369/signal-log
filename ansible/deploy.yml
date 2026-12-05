@@ -843,6 +843,8 @@
         - signal-log-cycle.timer
         - signal-log-digest.service
         - signal-log-digest.timer
+        - signal-log-refresh-poll.service   # the owner's refresh button (.github/workflows/refresh.yml)
+        - signal-log-refresh-poll.timer
       register: units
       tags: [cron, timer]
 
@@ -862,6 +864,7 @@
       loop:
         - signal-log-cycle.timer
         - signal-log-digest.timer
+        - signal-log-refresh-poll.timer
       tags: [cron, timer]
 
     # Superseded by the timers above. Removed rather than left to double-fire.
