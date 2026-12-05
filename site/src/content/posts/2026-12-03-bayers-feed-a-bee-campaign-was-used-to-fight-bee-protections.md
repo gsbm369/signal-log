@@ -11,8 +11,8 @@ heat: 37
 score: 0.27452
 readMinutes: 1
 image: "https://storage.ghost.io/c/29/e8/29e80d64-2cf5-435f-9e09-e2a1fb93997f/content/images/2026/11/feedabee_zoomed_out_55.png"
-hnPoints: 532
-hnComments: 188
+hnPoints: 542
+hnComments: 194
 buzz: 100
 ---
 

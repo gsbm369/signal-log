@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 59
 score: 0.63225
 readMinutes: 1
-hnPoints: 0
+hnPoints: 2
 hnComments: 0
-buzz: 0
+buzz: 18
 ---
 
 Securing your API keys is an annoying affair. We're all guilty of making one big credential and then reusing it across different agents and services because it's just convenient . Hell, I'm guilty of this even though I have enough SRE experience to know that doing so is a bad idea. What if it was easy to just make temporary credentials that you can use from anywhere and rest easy knowing that they will expire at some point? This is why we've developed Temporary Credentials . They're like the wristband at a music festival. Our STS endpoint checks your admission ticket (an access key) at the door, gives your agent the wristband, and then it's off to do whatever it wants and can get back into its bucket easily with just the wristband. The catch is that the wristband never stops being tied to your ticket. Every time your agent flashes it, Tigris checks your ticket too, so if you cancel the t
