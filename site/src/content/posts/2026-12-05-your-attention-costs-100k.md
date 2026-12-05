@@ -12,8 +12,8 @@ score: 0.51645
 readMinutes: 1
 image: "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png"
 imageAlt: "Four viral AI startup launch tweets on X: TypeSafe AI Jev (40.2M views), Tavus Griffin (21.3M views), Tacit (11M views), and Truffle (2.5M views)."
-hnPoints: 849
-hnComments: 387
+hnPoints: 915
+hnComments: 410
 buzz: 100
 ---
 

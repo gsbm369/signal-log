@@ -10,8 +10,8 @@ tags: ["tech"]
 heat: 41
 score: 0.46577
 readMinutes: 1
-hnPoints: 508
-hnComments: 309
+hnPoints: 576
+hnComments: 344
 buzz: 100
 ---
 
