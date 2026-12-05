@@ -10,7 +10,7 @@ tags: ["linux"]
 heat: 67
 score: 0.71112
 readMinutes: 1
-hnPoints: 42
+hnPoints: 44
 hnComments: 52
 buzz: 61
 ---

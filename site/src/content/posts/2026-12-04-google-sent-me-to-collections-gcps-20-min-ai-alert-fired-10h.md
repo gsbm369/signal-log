@@ -10,8 +10,8 @@ tags: ["gcp"]
 heat: 54
 score: 0.48949
 readMinutes: 1
-hnPoints: 602
-hnComments: 338
+hnPoints: 610
+hnComments: 344
 buzz: 100
 ---
 

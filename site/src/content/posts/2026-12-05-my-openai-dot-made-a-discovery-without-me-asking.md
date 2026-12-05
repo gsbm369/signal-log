@@ -10,8 +10,8 @@ tags: ["openai"]
 heat: 69
 score: 0.74625
 readMinutes: 1
-hnPoints: 641
-hnComments: 309
+hnPoints: 781
+hnComments: 395
 buzz: 100
 ---
 

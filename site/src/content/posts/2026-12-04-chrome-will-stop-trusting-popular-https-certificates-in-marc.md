@@ -11,9 +11,9 @@ heat: 70
 score: 0.75694
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
-hnPoints: 0
+hnPoints: 2
 hnComments: 0
-buzz: 0
+buzz: 18
 ---
 
 Google is suddenly hitting the gas on post-quantum HTTPS.
