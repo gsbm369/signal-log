@@ -11,7 +11,7 @@ heat: 37
 score: 0.37249
 readMinutes: 1
 image: "https://modulovalue.com/assets/posts/vectorizing-ascii-decoding/social_preview.png"
-hnPoints: 16
+hnPoints: 17
 hnComments: 4
 buzz: 46
 ---

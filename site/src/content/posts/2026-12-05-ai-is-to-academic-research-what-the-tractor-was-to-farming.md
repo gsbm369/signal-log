@@ -12,9 +12,9 @@ score: 0.98317
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/smaller-teams-cover-150x150.jpg"
 imageAlt: "A long empty seminar table, one notebook and a pencil on the wood."
-hnPoints: 9
+hnPoints: 11
 hnComments: 1
-buzz: 37
+buzz: 40
 ---
 
 Professor Thore Husfeldt recently gave a talk entitled The Collapse of the Proof Economy. A key element of his model is what is happening to science funding in the AI era. Previously, a professor (say Alice) would describe a feasible and interesting research program. The professor would get funding for, say, five years. They would Continue reading AI is to academic research what the tractor was to farming
