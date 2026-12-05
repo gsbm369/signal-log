@@ -12,8 +12,8 @@ score: 0.24638
 readMinutes: 1
 image: "https://heresy.rachelshu.com/og.jpg"
 imageAlt: "An open illuminated manuscript on a wooden desk: the title page, with a gilded Shield of the Trinity."
-hnPoints: 574
-hnComments: 437
+hnPoints: 575
+hnComments: 439
 buzz: 100
 ---
 

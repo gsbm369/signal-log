@@ -11,8 +11,8 @@ heat: 53
 score: 0.29488
 readMinutes: 1
 image: "https://github.com/sethmlarson.png"
-hnPoints: 340
-hnComments: 117
+hnPoints: 341
+hnComments: 119
 buzz: 94
 ---
 
