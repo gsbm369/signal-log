@@ -1,0 +1,49 @@
+name: Refresh blog
+
+# The owner's refresh button: Actions -> "Refresh blog" -> Run workflow, from
+# the web or the GitHub mobile app.
+#
+# It does NOT reach the homelab. The home network stays closed: this workflow
+# only moves the `refresh-request` branch to a new empty commit, and the homelab
+# polls that branch OUTBOUND every 5 minutes (scripts/refresh-poll.sh) and
+# starts a publish cycle when it has moved. No port opened, no new secret: the
+# push here uses the workflow's own GITHUB_TOKEN, scoped to this repository.
+#
+# Who can press it: workflow_dispatch requires write access to the repository.
+# Visitors to the blog and forks cannot run it.
+#
+# Pressing it twice before the next poll yields ONE cycle (the poller only sees
+# where the branch is now). The poller also holds a request while a cycle is
+# running, and for 15 minutes after the last one ended.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-request
+  cancel-in-progress: false
+
+jobs:
+  request:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          sparse-checkout: README.md
+      - name: Move refresh-request to a new empty commit
+        run: |
+          set -eu
+          git config user.name "signal.log refresh button"
+          git config user.email "refresh-button@users.noreply.github.com"
+          # Parentless commit of the empty tree: the branch stays one commit
+          # long however often the button is pressed, and carries no files.
+          tree=$(git mktree </dev/null)
+          sha=$(git commit-tree "$tree" -m "refresh requested by ${GITHUB_ACTOR} at $(date -u +%Y-%m-%dT%H:%M:%SZ)")
+          git push --force origin "${sha}:refs/heads/refresh-request"
+          echo "### Refresh requested" >> "$GITHUB_STEP_SUMMARY"
+          echo "The homelab checks every 5 minutes; the site updates about 2 minutes after that." >> "$GITHUB_STEP_SUMMARY"
+          echo "Held while a cycle is running and for 15 minutes after the last one." >> "$GITHUB_STEP_SUMMARY"
