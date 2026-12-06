@@ -11,9 +11,9 @@ heat: 87
 score: 1.09676
 readMinutes: 1
 image: "https://rodrigodd.github.io/assets/embedded-rust-from-scratch/pic32cm-pl-curiosity-nano.webp"
-hnPoints: 2
+hnPoints: 3
 hnComments: 0
-buzz: 18
+buzz: 22
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

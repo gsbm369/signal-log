@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 50
 score: 0.43291
 readMinutes: 1
-hnPoints: 316
-hnComments: 65
-buzz: 93
+hnPoints: 388
+hnComments: 91
+buzz: 96
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

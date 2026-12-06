@@ -12,9 +12,9 @@ score: 0.47807
 readMinutes: 1
 image: "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image"
 imageAlt: "A single ink line meanders from left to right like a river, under the title The bitter lesson for agent memory."
-hnPoints: 327
-hnComments: 110
-buzz: 93
+hnPoints: 422
+hnComments: 138
+buzz: 97
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

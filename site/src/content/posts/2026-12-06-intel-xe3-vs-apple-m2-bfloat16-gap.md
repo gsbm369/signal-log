@@ -1,18 +1,18 @@
 ---
-title: "Steam, WebKit and the Road to Mac OS 9"
+title: "Intel Xe3 vs Apple M2 bfloat16 gap"
 description: "Lobsters linked this without a summary. Follow the link for the article."
-pubDate: 2026-12-05T15:55:08+00:00
-addedAt: 2026-12-06T05:07:07.421079+00:00
+pubDate: 2026-12-06T11:46:49+00:00
+addedAt: 2026-12-06T15:00:37.112391+00:00
 source: "Lobsters"
 category: aggregators
-sourceUrl: "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9"
+sourceUrl: "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
 tags: ["tech"]
-heat: 50
-score: 0.45119
+heat: 62
+score: 0.66229
 readMinutes: 1
-hnPoints: 154
-hnComments: 34
-buzz: 81
+hnPoints: 3
+hnComments: 0
+buzz: 22
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
