@@ -12,8 +12,8 @@ score: 0.21819
 readMinutes: 1
 image: "https://cleanyour.tv/docs/og.png"
 imageAlt: "Clean Your TV. Your TV, minus the ads."
-hnPoints: 585
-hnComments: 200
+hnPoints: 591
+hnComments: 202
 buzz: 100
 ---
 
