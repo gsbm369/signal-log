@@ -11,9 +11,9 @@ heat: 54
 score: 0.52453
 readMinutes: 1
 image: "https://here.now/og/proud-hollow-p79v.jpg"
-hnPoints: 288
-hnComments: 100
-buzz: 91
+hnPoints: 312
+hnComments: 109
+buzz: 92
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

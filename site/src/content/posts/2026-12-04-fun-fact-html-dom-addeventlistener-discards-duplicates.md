@@ -11,9 +11,9 @@ heat: 73
 score: 0.81791
 readMinutes: 1
 image: "https://devblogs.microsoft.com/oldnewthing/wp-content/uploads/sites/38/2019/02/ShowCover.jpg"
-hnPoints: 0
+hnPoints: 1
 hnComments: 0
-buzz: 0
+buzz: 11
 ---
 
 Can't do it twice, but what if you want to? The post Fun fact: HTML DOM addEventListener discards duplicates appeared first on The Old New Thing .
