@@ -12,8 +12,8 @@ score: 0.98317
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/smaller-teams-cover-150x150.jpg"
 imageAlt: "A long empty seminar table, one notebook and a pencil on the wood."
-hnPoints: 21
-hnComments: 3
+hnPoints: 22
+hnComments: 4
 buzz: 50
 ---
 

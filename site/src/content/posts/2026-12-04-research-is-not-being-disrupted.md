@@ -12,9 +12,9 @@ score: 0.92834
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/research-not-disrupted-cover-150x150.jpg"
 imageAlt: "Illustration of mathematicians marching under a banner: Mathematicians for human creativity, not AI automation"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 3
+hnComments: 2
+buzz: 22
 ---
 
 Modern universities use words like ‘research’ without really understanding the concept. That’s why they react so poorly to AI breakthroughs. That’s why you have mathematicians protesting in the streets. Let me define what research is. Doing research means being creative, trying new things, figuring out what works, asking new questions, trying to find new answers. Continue reading Research is not being disrupted

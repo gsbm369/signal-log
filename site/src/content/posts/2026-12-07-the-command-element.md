@@ -12,9 +12,9 @@ score: 0.74849
 readMinutes: 1
 image: "https://heydonworks.com/images/unofficial.png"
 imageAlt: "An empty, self-closing HTML tag"
-hnPoints: 0
+hnPoints: 1
 hnComments: 0
-buzz: 0
+buzz: 11
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

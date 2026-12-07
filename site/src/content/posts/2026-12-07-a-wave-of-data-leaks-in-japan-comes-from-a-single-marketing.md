@@ -11,9 +11,9 @@ heat: 49
 score: 0.71434
 readMinutes: 1
 image: "https://media.unseen-japan.com/wp-content/uploads/2026/11/pixta_76612209_M.jpg"
-hnPoints: 77
-hnComments: 16
-buzz: 70
+hnPoints: 97
+hnComments: 26
+buzz: 74
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
