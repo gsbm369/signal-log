@@ -12,8 +12,8 @@ score: 0.83558
 readMinutes: 1
 image: "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png"
 imageAlt: "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets."
-hnPoints: 525
-hnComments: 242
+hnPoints: 847
+hnComments: 293
 buzz: 100
 ---
 

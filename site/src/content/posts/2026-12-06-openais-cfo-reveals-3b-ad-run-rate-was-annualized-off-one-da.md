@@ -11,9 +11,9 @@ heat: 73
 score: 0.87408
 readMinutes: 1
 image: "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&amp;name=large"
-hnPoints: 323
-hnComments: 187
-buzz: 93
+hnPoints: 341
+hnComments: 194
+buzz: 94
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
