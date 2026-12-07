@@ -11,9 +11,9 @@ heat: 56
 score: 0.56277
 readMinutes: 1
 image: "https://www.dogatekin.com/_app/immutable/assets/og-cover.BzMODwWE.jpg"
-hnPoints: 463
-hnComments: 76
-buzz: 99
+hnPoints: 534
+hnComments: 83
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

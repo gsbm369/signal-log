@@ -11,8 +11,8 @@ heat: 79
 score: 0.83597
 readMinutes: 1
 image: "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&amp;h=600&amp;crop=faces&amp;fit=crop&amp;fm=jpg"
-hnPoints: 547
-hnComments: 324
+hnPoints: 650
+hnComments: 362
 buzz: 100
 ---
 

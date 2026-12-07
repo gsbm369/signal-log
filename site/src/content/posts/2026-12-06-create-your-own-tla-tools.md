@@ -11,9 +11,9 @@ heat: 66
 score: 0.61092
 readMinutes: 1
 image: "https://ahelwer.ca/post/2026-12-06-tla-tutorial/seattle.jpg"
-hnPoints: 2
+hnPoints: 6
 hnComments: 0
-buzz: 18
+buzz: 31
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
