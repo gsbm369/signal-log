@@ -15,6 +15,10 @@ want() { [ "$2" = "$3" ] && ok "$1" || bad "$1 (got '$2', want '$3')"; }
 mkdir -p "$T/bin"
 cat > "$T/bin/git" <<'EOF'
 #!/usr/bin/env bash
+case "$1" in
+  fetch) exit 0 ;;
+  log)   cat "$FAKE/pressed"; exit 0 ;;
+esac
 r="$(cat "$FAKE/remote")"
 [ "$r" = FAIL ] && exit 128
 [ -n "$r" ] && printf '%s\trefs/heads/refresh-request\n' "$r"
@@ -27,6 +31,10 @@ cat > "$T/bin/systemctl" <<'EOF'
 case "$*" in *--timestamp=*) echo "Invalid value: unix." >&2; exit 1 ;; esac
 case "$*" in
   *"-p ActiveState"*)           cat "$FAKE/active" ;;
+  *"-p Result"*)                cat "$FAKE/result" ;;
+  *"-p ExecMainStartTimestampMonotonic"*)
+      l="$(cat "$FAKE/started")"; [ "$l" = 0 ] && { echo 0; exit 0; }
+      up="$(cut -d. -f1 /proc/uptime)"; echo $(( (up - ($(date +%s) - l)) * 1000000 )) ;;
   *"-p ExecMainExitTimestampMonotonic"*)
       l="$(cat "$FAKE/last")"; [ "$l" = 0 ] && { echo 0; exit 0; }
       up="$(cut -d. -f1 /proc/uptime)"; echo $(( (up - ($(date +%s) - l)) * 1000000 )) ;;
@@ -37,7 +45,8 @@ chmod +x "$T/bin/"*
 
 export FAKE="$T" PATH="$T/bin:$PATH" SYSTEMCTL="$T/bin/systemctl"
 export REFRESH_STATE="$T/seen" REFRESH_COOLDOWN_S=900
-reset() { rm -f "$T/seen" "$T/starts" "$T/startfail"; echo inactive > "$T/active"; echo 0 > "$T/last"; }
+reset() { rm -f "$T/seen" "$T/starts" "$T/startfail"; echo inactive > "$T/active"; echo 0 > "$T/last"
+          echo 0 > "$T/started"; echo success > "$T/result"; date +%s > "$T/pressed"; }
 remote() { printf '%s' "$1" > "$T/remote"; }
 poll()   { "$POLL" >> "$T/log" 2>&1; echo $?; }
 starts() { [ -e "$T/starts" ] && wc -l < "$T/starts" | tr -d ' ' || echo 0; }
@@ -84,6 +93,28 @@ want "  ... the press is picked up at the next poll" "$(poll >/dev/null; starts)
 reset; remote "$A"; poll >/dev/null; remote "$B"; touch "$T/startfail"
 want "a start that fails exits 1" "$(poll)" 1
 want "  ... and keeps the request pending" "$(cat "$T/seen")" "$A"
+
+echo "-- a press already served --"
+now=$(date +%s)
+reset; remote "$A"; poll >/dev/null; remote "$B"
+echo $((now-180)) > "$T/pressed"; echo $((now-120)) > "$T/started"; echo $((now-1000)) > "$T/last"
+want "a cycle that STARTED after the press and succeeded serves it: no second cycle" "$(poll >/dev/null; starts)" 0
+want "  ... the request is marked done" "$(cat "$T/seen")" "$B"
+grep -q "served by the cycle" "$T/log" && ok "  ... and the log says which cycle served it" || bad "  ... and the log says which cycle served it"
+
+reset; remote "$A"; poll >/dev/null; remote "$B"
+echo $((now-180)) > "$T/pressed"; echo $((now-120)) > "$T/started"; echo $((now-1000)) > "$T/last"; echo exit-code > "$T/result"
+want "a cycle after the press that FAILED does not serve it: a new cycle runs" "$(poll >/dev/null; starts)" 1
+
+reset; remote "$A"; poll >/dev/null; remote "$B"
+echo $((now-60)) > "$T/pressed"; echo $((now-1200)) > "$T/started"; echo $((now-1000)) > "$T/last"
+want "a cycle that started 19 min BEFORE the press does not serve it" "$(poll >/dev/null; starts)" 1
+
+# 2026-12-11 exactly: cycle started 08:53:42, pressed 08:54:04 (22 s later),
+# live 08:56. The cycle fetched feeds after the press; it served it.
+reset; remote "$A"; poll >/dev/null; remote "$B"
+echo $((now-150)) > "$T/started"; echo $((now-128)) > "$T/pressed"; echo $((now-1000)) > "$T/last"
+want "2026-12-11: a cycle that started 22 s before the press serves it" "$(poll >/dev/null; starts)" 0
 
 echo
 [ "$FAILS" -eq 0 ] && { echo "All refresh-poll tests passed."; exit 0; }

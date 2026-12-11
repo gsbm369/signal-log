@@ -59,13 +59,38 @@ if [ "$state" = "activating" ] || [ "$state" = "active" ] || [ "$state" = "deact
   exit 0
 fi
 
+up="$(cut -d. -f1 /proc/uptime)"
+now="$(date +%s)"
+
+# A press already SERVED: a successful cycle that started after the press, or
+# at most SERVED_GRACE_S before it (its feed fetch then still ran after the
+# press), did what the press asked. 2026-12-11: the boot catch-up cycle started
+# 08:53:42, the owner pressed 08:54:04, the site was live 08:56; without this a
+# second identical cycle followed 15 minutes later. A cycle that failed, or
+# started earlier than the grace, serves nothing. If the press time cannot be
+# read, fall through and run as usual.
+SERVED_GRACE_S="${REFRESH_SERVED_GRACE_S:-300}"
+pressed="$(timeout 30 git fetch -q origin "+${REF}:refs/remotes/origin/refresh-request" 2>/dev/null \
+           && git log -1 --format=%ct refs/remotes/origin/refresh-request 2>/dev/null)"
+smono="$("$SYSTEMCTL" --user show "$UNIT" -p ExecMainStartTimestampMonotonic --value 2>/dev/null)"
+result="$("$SYSTEMCTL" --user show "$UNIT" -p Result --value 2>/dev/null)"
+case "$pressed" in ''|*[!0-9]*) pressed=0 ;; esac
+case "$smono" in ''|*[!0-9]*) smono=0 ;; esac
+if [ "$pressed" -gt 0 ] && [ "$smono" -gt 0 ] && [ "$result" = "success" ]; then
+  started_at=$(( now - (up - smono / 1000000) ))
+  if [ "$started_at" -ge $(( pressed - SERVED_GRACE_S )) ]; then
+    printf '%s\n' "$remote" > "$STATE"
+    log "request ${remote:0:7} served by the cycle that started $(date -d "@$started_at" '+%H:%M:%S') (press at $(date -d "@$pressed" '+%H:%M:%S')); no second cycle"
+    exit 0
+  fi
+fi
+
 # Monotonic (usec since boot), not wall clock: systemd 249 on this host has no
 # --timestamp=unix ("Invalid value: unix."), and the wall-clock form ends in a
 # zone abbreviation (IST) that `date -d` cannot read reliably. 0 = no cycle has
 # ended since boot, so nothing to cool down from.
 mono="$("$SYSTEMCTL" --user show "$UNIT" -p ExecMainExitTimestampMonotonic --value 2>/dev/null)"
 case "$mono" in ''|*[!0-9]*) mono=0 ;; esac
-up="$(cut -d. -f1 /proc/uptime)"
 age=$(( mono > 0 ? up - mono / 1000000 : COOLDOWN_S ))
 if [ "$age" -lt "$COOLDOWN_S" ]; then
   log "request ${remote:0:7} held: last cycle ended ${age}s ago (< ${COOLDOWN_S}s)"
