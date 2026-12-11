@@ -11,9 +11,9 @@ heat: 49
 score: 0.54851
 readMinutes: 1
 image: "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp"
-hnPoints: 331
-hnComments: 108
-buzz: 93
+hnPoints: 608
+hnComments: 199
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

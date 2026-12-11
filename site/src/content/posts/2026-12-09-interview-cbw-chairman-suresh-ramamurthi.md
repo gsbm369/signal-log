@@ -1,0 +1,21 @@
+---
+title: "Interview: CBW Chairman Suresh Ramamurthi"
+description: "How AI Agents Are Reshaping the Business and Experience of Banking"
+pubDate: 2026-12-09T13:59:28+00:00
+addedAt: 2026-12-11T06:55:10.124583+00:00
+source: "Fintech Business Weekly"
+category: fintech
+sourceUrl: "https://fintechbusinessweekly.substack.com/p/interview-cbw-chairman-suresh-ramamurthi"
+tags: ["tech"]
+heat: 48
+score: 0.57322
+readMinutes: 1
+image: "https://substackcdn.com/image/fetch/$s_!LNAA!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F226fbbdc-035f-4e28-bfc4-6f314a45c53a_1400x1400.png"
+hnPoints: 0
+hnComments: 0
+buzz: 0
+---
+
+How AI Agents Are Reshaping the Business and Experience of Banking
+
+*Reproduced from the Fintech Business Weekly feed. No model was used to write this entry — follow the link for the full article.*

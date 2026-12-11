@@ -11,9 +11,9 @@ heat: 71
 score: 1.01532
 readMinutes: 1
 image: "https://simonkoeck.com/og/google-formbox-django-template-rce.png"
-hnPoints: 101
-hnComments: 29
-buzz: 74
+hnPoints: 120
+hnComments: 42
+buzz: 77
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

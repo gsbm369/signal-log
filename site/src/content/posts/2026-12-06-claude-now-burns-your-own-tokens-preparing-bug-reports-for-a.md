@@ -11,8 +11,8 @@ heat: 59
 score: 0.74616
 readMinutes: 1
 image: "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&amp;name=large"
-hnPoints: 539
-hnComments: 157
+hnPoints: 601
+hnComments: 165
 buzz: 100
 ---
 

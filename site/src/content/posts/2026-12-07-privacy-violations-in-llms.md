@@ -10,9 +10,9 @@ tags: ["inference", "breach"]
 heat: 64
 score: 0.8553
 readMinutes: 1
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 24
+hnComments: 1
+buzz: 52
 ---
 
 Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...
