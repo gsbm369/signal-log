@@ -12,9 +12,9 @@ score: 0.98069
 readMinutes: 1
 image: "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg"
 imageAlt: "Franz Bruckhoff profile picture"
-hnPoints: 426
-hnComments: 203
-buzz: 97
+hnPoints: 966
+hnComments: 498
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

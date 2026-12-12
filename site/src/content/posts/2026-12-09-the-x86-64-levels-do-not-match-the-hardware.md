@@ -11,9 +11,9 @@ heat: 66
 score: 0.96728
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/x86-levels-cover-150x150.jpg"
-hnPoints: 118
-hnComments: 75
-buzz: 77
+hnPoints: 143
+hnComments: 88
+buzz: 80
 ---
 
 When you compile code for x86-64 processors, you must decide which instructions the compiler may use. If you target the oldest x86-64 processors, your binary runs everywhere, but it cannot use most of what recent processors offer. If you target a recent processor, your binary may crash on an older machine. In 2020, AMD, Intel, Continue reading The x86-64 levels do not match the hardware

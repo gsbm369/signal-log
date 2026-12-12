@@ -11,8 +11,8 @@ heat: 54
 score: 0.68359
 readMinutes: 1
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
-hnPoints: 486
-hnComments: 262
+hnPoints: 587
+hnComments: 295
 buzz: 100
 ---
 

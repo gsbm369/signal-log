@@ -11,9 +11,9 @@ heat: 56
 score: 0.73737
 readMinutes: 1
 image: "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png"
-hnPoints: 136
-hnComments: 57
-buzz: 79
+hnPoints: 272
+hnComments: 119
+buzz: 90
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

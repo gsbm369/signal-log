@@ -11,9 +11,9 @@ heat: 62
 score: 0.87375
 readMinutes: 1
 image: "https://techcrunch.com/wp-content/uploads/2019/12/Matthew-Prince-CloudflareDSC00252.jpg?resize=1200,800"
-hnPoints: 3
+hnPoints: 4
 hnComments: 0
-buzz: 22
+buzz: 26
 ---
 
 The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.

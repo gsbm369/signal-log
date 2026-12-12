@@ -11,8 +11,8 @@ heat: 49
 score: 0.54851
 readMinutes: 1
 image: "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp"
-hnPoints: 608
-hnComments: 199
+hnPoints: 609
+hnComments: 201
 buzz: 100
 ---
 

@@ -10,9 +10,9 @@ tags: ["wasm"]
 heat: 69
 score: 1.03289
 readMinutes: 1
-hnPoints: 0
+hnPoints: 4
 hnComments: 0
-buzz: 0
+buzz: 26
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

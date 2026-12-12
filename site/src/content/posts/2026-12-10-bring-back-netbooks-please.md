@@ -11,9 +11,9 @@ heat: 43
 score: 0.47442
 readMinutes: 1
 image: "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp"
-hnPoints: 330
-hnComments: 344
-buzz: 93
+hnPoints: 601
+hnComments: 576
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
