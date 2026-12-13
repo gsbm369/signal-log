@@ -12,7 +12,7 @@ score: 0.68359
 readMinutes: 1
 image: "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
 hnPoints: 587
-hnComments: 295
+hnComments: 297
 buzz: 100
 ---
 

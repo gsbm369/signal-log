@@ -11,9 +11,9 @@ heat: 57
 score: 0.7452
 readMinutes: 1
 image: "https://jpegxl.info/images/OG_Image-JPEG_XL-neon-tunnel-glow.webp"
-hnPoints: 2
+hnPoints: 4
 hnComments: 0
-buzz: 18
+buzz: 26
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

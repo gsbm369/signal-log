@@ -11,7 +11,7 @@ heat: 66
 score: 0.96728
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/x86-levels-cover-150x150.jpg"
-hnPoints: 143
+hnPoints: 146
 hnComments: 88
 buzz: 80
 ---

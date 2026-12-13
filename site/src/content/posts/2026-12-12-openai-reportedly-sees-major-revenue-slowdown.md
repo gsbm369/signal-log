@@ -11,9 +11,9 @@ heat: 71
 score: 1.09252
 readMinutes: 1
 image: "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
-hnPoints: 7
+hnPoints: 8
 hnComments: 1
-buzz: 33
+buzz: 35
 ---
 
 OpenAI reportedly missed most of its revenue targets in November.

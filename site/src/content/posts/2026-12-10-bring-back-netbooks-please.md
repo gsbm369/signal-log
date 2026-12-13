@@ -11,8 +11,8 @@ heat: 43
 score: 0.47442
 readMinutes: 1
 image: "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp"
-hnPoints: 601
-hnComments: 576
+hnPoints: 603
+hnComments: 582
 buzz: 100
 ---
 
