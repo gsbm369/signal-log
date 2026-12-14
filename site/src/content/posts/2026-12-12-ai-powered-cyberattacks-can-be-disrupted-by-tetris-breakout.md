@@ -11,7 +11,7 @@ heat: 65
 score: 0.6981
 readMinutes: 1
 image: "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg"
-hnPoints: 27
+hnPoints: 28
 hnComments: 5
 buzz: 54
 ---

@@ -10,9 +10,9 @@ tags: ["rust"]
 heat: 73
 score: 0.84411
 readMinutes: 1
-hnPoints: 31
-hnComments: 10
-buzz: 56
+hnPoints: 51
+hnComments: 13
+buzz: 64
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

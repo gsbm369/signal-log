@@ -12,9 +12,9 @@ score: 0.68709
 readMinutes: 1
 image: "https://joshua.hu/assets/img/social/setting-dhcp-dns-server-funbox-softathome-router.png"
 imageAlt: "Setting the DHCP DNS server on a Funbox (SoftAtHome) router | Joshua Rogers&#39; Scribbles"
-hnPoints: 0
+hnPoints: 1
 hnComments: 0
-buzz: 0
+buzz: 11
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
