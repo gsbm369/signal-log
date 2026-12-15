@@ -11,9 +11,9 @@ heat: 69
 score: 0.94022
 readMinutes: 1
 image: "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMDEX31ZGY8Q4TSC7V8HR.png"
-hnPoints: 1
-hnComments: 0
-buzz: 11
+hnPoints: 30
+hnComments: 3
+buzz: 55
 ---
 
 Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.

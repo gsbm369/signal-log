@@ -11,9 +11,9 @@ heat: 67
 score: 0.89257
 readMinutes: 1
 image: "https://cdn.sanity.io/images/w77i7m8x/production/2587230ad18af9e77fff02bf417404dbdcf3134f-2304x1188.png"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 2
+hnComments: 1
+buzz: 18
 ---
 
 Some AI agents sign in as you by default. Here’s how to stop that.

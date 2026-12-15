@@ -11,9 +11,9 @@ heat: 67
 score: 0.90383
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg"
-hnPoints: 6
+hnPoints: 9
 hnComments: 0
-buzz: 31
+buzz: 37
 ---
 
 FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.
