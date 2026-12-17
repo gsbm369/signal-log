@@ -11,9 +11,9 @@ heat: 47
 score: 0.49834
 readMinutes: 1
 image: "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg"
-hnPoints: 456
-hnComments: 307
-buzz: 99
+hnPoints: 585
+hnComments: 399
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

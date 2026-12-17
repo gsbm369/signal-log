@@ -12,9 +12,9 @@ score: 0.68292
 readMinutes: 1
 image: "https://luke8086.dev/neonterm/images/neonterm-og.jpg"
 imageAlt: "Toshiba T3200SX running NeonTerm"
-hnPoints: 3
+hnPoints: 4
 hnComments: 0
-buzz: 22
+buzz: 26
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

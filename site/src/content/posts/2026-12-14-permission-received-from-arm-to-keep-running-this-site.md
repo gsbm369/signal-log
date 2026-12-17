@@ -10,8 +10,8 @@ tags: ["arm"]
 heat: 43
 score: 0.42539
 readMinutes: 1
-hnPoints: 929
-hnComments: 112
+hnPoints: 952
+hnComments: 114
 buzz: 100
 ---
 
