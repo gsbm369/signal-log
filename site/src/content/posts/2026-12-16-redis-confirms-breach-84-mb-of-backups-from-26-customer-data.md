@@ -11,7 +11,7 @@ heat: 48
 score: 0.55307
 readMinutes: 1
 image: "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&amp;h=630&amp;fit=crop"
-hnPoints: 418
+hnPoints: 424
 hnComments: 104
 buzz: 97
 ---

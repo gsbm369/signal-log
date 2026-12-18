@@ -11,9 +11,9 @@ heat: 84
 score: 1.40829
 readMinutes: 1
 image: "https://www.collabora.com/assets/images/blog/Collabora-Rust-Tyr_part5.jpg"
-hnPoints: 1
+hnPoints: 5
 hnComments: 0
-buzz: 11
+buzz: 29
 ---
 
 The final installment of our Tyr series explores GPU synchronization through DMA fences, DRM sync objects, and Rust’s new JobQueue, highlighting progress toward a fully upstream Rust GPU driver.

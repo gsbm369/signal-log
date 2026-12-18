@@ -12,8 +12,8 @@ score: 0.56116
 readMinutes: 1
 image: "https://opencode.ai/og/changelog-release-f93d336273.png"
 imageAlt: "OpenCode link card: “Release notes” and “What changed in each OpenCode release, with notes and videos.” beside a changelog release page with its notes and video, at an angle."
-hnPoints: 666
-hnComments: 359
+hnPoints: 890
+hnComments: 517
 buzz: 100
 ---
 

@@ -11,9 +11,9 @@ heat: 86
 score: 1.47567
 readMinutes: 1
 image: "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg"
-hnPoints: 0
+hnPoints: 6
 hnComments: 0
-buzz: 0
+buzz: 31
 ---
 
 Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.

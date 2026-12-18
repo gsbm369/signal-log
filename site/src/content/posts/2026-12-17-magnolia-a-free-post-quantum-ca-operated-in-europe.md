@@ -11,9 +11,9 @@ heat: 57
 score: 0.73838
 readMinutes: 1
 image: "https://blog.magnolia-ca.eu/images/magnolia_hello.png"
-hnPoints: 4
-hnComments: 1
-buzz: 26
+hnPoints: 246
+hnComments: 37
+buzz: 89
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

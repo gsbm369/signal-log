@@ -11,9 +11,9 @@ heat: 84
 score: 1.42541
 readMinutes: 1
 image: "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg"
-hnPoints: 0
+hnPoints: 2
 hnComments: 0
-buzz: 0
+buzz: 18
 ---
 
 Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.

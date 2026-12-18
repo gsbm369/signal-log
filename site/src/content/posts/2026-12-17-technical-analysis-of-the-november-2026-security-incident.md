@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 53
 score: 0.66148
 readMinutes: 1
-hnPoints: 145
-hnComments: 130
-buzz: 80
+hnPoints: 170
+hnComments: 145
+buzz: 83
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
