@@ -11,8 +11,8 @@ heat: 53
 score: 0.71661
 readMinutes: 1
 image: "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png"
-hnPoints: 485
-hnComments: 119
+hnPoints: 549
+hnComments: 145
 buzz: 100
 ---
 

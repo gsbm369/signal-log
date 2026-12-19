@@ -12,9 +12,9 @@ score: 0.63025
 readMinutes: 1
 image: "https://opengraph.githubassets.com/31893a0fffe56f29968d3b661a7e56bbd7b94a6da8f374ef680dcdf51276118d/V3sr/chonk.cpp"
 imageAlt: "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference. - V3sr/chonk.cpp"
-hnPoints: 316
-hnComments: 99
-buzz: 93
+hnPoints: 405
+hnComments: 115
+buzz: 97
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

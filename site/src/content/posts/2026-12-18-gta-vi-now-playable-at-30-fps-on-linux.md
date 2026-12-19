@@ -12,9 +12,9 @@ score: 0.67634
 readMinutes: 1
 image: "https://portwatch-vi.xyz/assets/img/social-miami.jpg"
 imageAlt: "Does GTA VI run on PC yet? PortWatch VI, a live tracker of every PC port effort"
-hnPoints: 481
-hnComments: 422
-buzz: 99
+hnPoints: 674
+hnComments: 632
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
