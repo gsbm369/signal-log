@@ -11,9 +11,9 @@ heat: 62
 score: 0.751
 readMinutes: 1
 image: "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png"
-hnPoints: 0
+hnPoints: 5
 hnComments: 0
-buzz: 0
+buzz: 29
 ---
 
 Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.

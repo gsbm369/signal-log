@@ -11,8 +11,8 @@ heat: 41
 score: 0.37474
 readMinutes: 1
 image: "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png"
-hnPoints: 1418
-hnComments: 394
+hnPoints: 1630
+hnComments: 469
 buzz: 100
 ---
 

@@ -11,7 +11,7 @@ heat: 73
 score: 1.12531
 readMinutes: 1
 image: "https://go.dev/doc/gopher/gopher5logo.jpg"
-hnPoints: 527
+hnPoints: 533
 hnComments: 199
 buzz: 100
 ---
