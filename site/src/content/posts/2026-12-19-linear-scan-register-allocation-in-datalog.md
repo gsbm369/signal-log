@@ -11,9 +11,9 @@ heat: 56
 score: 0.68531
 readMinutes: 1
 image: "https://bernsteinbear.com/favicon.ico"
-hnPoints: 31
+hnPoints: 54
 hnComments: 0
-buzz: 56
+buzz: 64
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

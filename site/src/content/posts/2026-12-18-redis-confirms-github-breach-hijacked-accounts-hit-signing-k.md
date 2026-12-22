@@ -12,9 +12,9 @@ score: 0.6114
 readMinutes: 1
 image: "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png"
 imageAlt: "Redis GitHub Breach"
-hnPoints: 348
-hnComments: 127
-buzz: 94
+hnPoints: 359
+hnComments: 138
+buzz: 95
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
