@@ -11,8 +11,8 @@ heat: 53
 score: 0.88092
 readMinutes: 1
 image: "https://aurorasilicon.org/og-image.png"
-hnPoints: 611
-hnComments: 500
+hnPoints: 875
+hnComments: 733
 buzz: 100
 ---
 

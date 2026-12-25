@@ -11,9 +11,9 @@ heat: 56
 score: 0.94316
 readMinutes: 1
 image: "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 11
+hnComments: 1
+buzz: 40
 ---
 
 Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.

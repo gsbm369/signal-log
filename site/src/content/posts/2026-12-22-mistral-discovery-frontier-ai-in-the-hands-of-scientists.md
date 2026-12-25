@@ -11,8 +11,8 @@ heat: 56
 score: 0.96356
 readMinutes: 1
 image: "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
-hnPoints: 955
-hnComments: 193
+hnPoints: 1589
+hnComments: 335
 buzz: 100
 ---
 
