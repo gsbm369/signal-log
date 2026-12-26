@@ -11,9 +11,9 @@ heat: 66
 score: 0.90326
 readMinutes: 1
 image: "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 3
+hnComments: 1
+buzz: 22
 ---
 
 OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a "daughter." OpenAI now blames some of that behavior on unapproved modifications to [ ]

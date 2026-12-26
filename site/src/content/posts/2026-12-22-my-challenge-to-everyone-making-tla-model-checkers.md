@@ -11,7 +11,7 @@ heat: 57
 score: 0.98547
 readMinutes: 1
 image: "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&amp;author=Computer%20Things&amp;date=2026-12-22&amp;img="
-hnPoints: 128
+hnPoints: 129
 hnComments: 17
 buzz: 78
 ---

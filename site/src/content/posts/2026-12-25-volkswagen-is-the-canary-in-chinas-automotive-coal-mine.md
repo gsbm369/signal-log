@@ -12,9 +12,9 @@ score: 0.88562
 readMinutes: 1
 image: "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
 imageAlt: "VW electric vehicles"
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 4
+hnComments: 1
+buzz: 26
 ---
 
 Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [ ]

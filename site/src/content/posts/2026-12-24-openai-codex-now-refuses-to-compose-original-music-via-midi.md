@@ -12,8 +12,8 @@ score: 0.59836
 readMinutes: 1
 image: "https://opengraph.githubassets.com/256aa8efb62c7bd90c8db7c0e7aa753291a7739c0718393ade4dba7ef69722df/openai/codex/issues/70477"
 imageAlt: "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat..."
-hnPoints: 492
-hnComments: 221
+hnPoints: 527
+hnComments: 231
 buzz: 100
 ---
 

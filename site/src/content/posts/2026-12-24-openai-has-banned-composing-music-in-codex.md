@@ -10,9 +10,9 @@ tags: ["openai"]
 heat: 44
 score: 0.45279
 readMinutes: 1
-hnPoints: 349
-hnComments: 218
-buzz: 94
+hnPoints: 360
+hnComments: 224
+buzz: 95
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.
