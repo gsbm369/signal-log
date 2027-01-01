@@ -12,9 +12,9 @@ score: 0.79035
 readMinutes: 1
 image: "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
 imageAlt: "A crowd of parked European EVs."
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 42
+hnComments: 65
+buzz: 61
 ---
 
 Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped "Neue Klasse" EV alongside the 2027 Mercedes-Benz GLC [ ]

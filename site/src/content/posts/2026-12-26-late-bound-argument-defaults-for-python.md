@@ -10,9 +10,9 @@ tags: ["python"]
 heat: 75
 score: 1.56737
 readMinutes: 1
-hnPoints: 0
+hnPoints: 1
 hnComments: 0
-buzz: 0
+buzz: 11
 ---
 
 LWN.net linked this without a summary. Follow the link for the article.

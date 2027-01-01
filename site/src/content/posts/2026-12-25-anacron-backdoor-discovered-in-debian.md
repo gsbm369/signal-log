@@ -11,7 +11,7 @@ heat: 51
 score: 0.83687
 readMinutes: 1
 hnPoints: 3
-hnComments: 1
+hnComments: 2
 buzz: 22
 ---
 

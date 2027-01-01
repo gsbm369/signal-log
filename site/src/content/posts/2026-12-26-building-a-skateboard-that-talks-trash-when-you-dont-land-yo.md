@@ -11,9 +11,9 @@ heat: 46
 score: 0.69271
 readMinutes: 1
 image: "https://imagedelivery.net/_KKQ2p8Uk9OruvuF07KWqw/4708dba8-8f8a-4954-9086-02f8e3a19c00/w=800"
-hnPoints: 2
+hnPoints: 3
 hnComments: 0
-buzz: 18
+buzz: 22
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

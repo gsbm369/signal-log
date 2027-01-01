@@ -10,9 +10,9 @@ tags: ["tech"]
 heat: 69
 score: 0.94992
 readMinutes: 1
-hnPoints: 0
-hnComments: 0
-buzz: 0
+hnPoints: 93
+hnComments: 32
+buzz: 73
 ---
 
 LWN.net linked this without a summary. Follow the link for the article.

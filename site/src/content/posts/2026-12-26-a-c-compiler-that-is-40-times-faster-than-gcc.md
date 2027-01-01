@@ -11,6 +11,9 @@ heat: 57
 score: 0.99145
 readMinutes: 1
 image: "https://lemire.me/blog/wp-content/uploads/2026/12/ftlc-cover-150x150.jpg"
+hnPoints: 32
+hnComments: 13
+buzz: 56
 ---
 
 A few hours ago, a compiler called FTLC appeared. It promises to compile C and C++ much faster. FTLC is an unusual compiler. An object file (.o) contains your source code, and the machine code is generated when you link. The compiler sees the whole program at once. It optimizes maximally (-O3) by default, and Continue reading A C++ compiler that is 40 times faster than GCC

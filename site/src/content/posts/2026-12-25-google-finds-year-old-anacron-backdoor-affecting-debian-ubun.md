@@ -11,9 +11,9 @@ heat: 56
 score: 0.96795
 readMinutes: 1
 image: "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg"
-hnPoints: 3
+hnPoints: 9
 hnComments: 0
-buzz: 22
+buzz: 37
 ---
 
 Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.

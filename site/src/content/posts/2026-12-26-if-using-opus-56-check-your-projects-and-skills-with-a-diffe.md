@@ -10,9 +10,9 @@ tags: ["claude"]
 heat: 44
 score: 0.6527
 readMinutes: 1
-hnPoints: 400
-hnComments: 189
-buzz: 96
+hnPoints: 636
+hnComments: 336
+buzz: 100
 ---
 
 Hacker News Best linked this without a summary. Follow the link for the article.

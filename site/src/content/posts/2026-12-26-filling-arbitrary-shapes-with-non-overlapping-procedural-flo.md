@@ -11,9 +11,9 @@ heat: 47
 score: 0.72034
 readMinutes: 1
 image: "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png"
-hnPoints: 1
-hnComments: 0
-buzz: 11
+hnPoints: 641
+hnComments: 50
+buzz: 100
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.

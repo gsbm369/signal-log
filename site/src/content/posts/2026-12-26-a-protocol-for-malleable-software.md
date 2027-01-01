@@ -12,9 +12,9 @@ score: 0.70734
 readMinutes: 1
 image: "https://stevekrouse.com/images/fabric-preview.png"
 imageAlt: "Steve Krouse&#x27;s website in edit mode, with colored arrows pointing at what it can do: edit right on the page, comment and tag an AI, every version and undo, granular access controls, pull requests reviewed by AI, fork the whole site, live chat."
-hnPoints: 5
+hnPoints: 7
 hnComments: 0
-buzz: 29
+buzz: 33
 ---
 
 Lobsters linked this without a summary. Follow the link for the article.
